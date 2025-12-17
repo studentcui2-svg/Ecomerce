@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "react-quill-new": "^3.7.0",
+    "resend": "^6.3.0"
+  }
+}

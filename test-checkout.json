@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "name": "Test Product",
+      "price": 1200,
+      "quantity": 1,
+      "size": "M",
+      "color": "Red"
+    }
+  ],
+  "shippingAddress": {
+    "fullName": "Test User",
+    "email": "test@example.com",
+    "phone": "1234567890",
+    "address": "123 Test Street",
+    "city": "Test City",
+    "postal": "12345",
+    "country": "PK"
+  }
+}
